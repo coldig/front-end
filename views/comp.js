@@ -44,7 +44,7 @@ function blankdias(){
     });
 }
 
-//cca sugbfuca criar calendario auitomic!!!!!!!!!!!!!!!!! AAAAAAAHh!!!
+//cca sugbfuca criar calendario auitomic!!!!!!!!!!!!!!!!! AAAAAAHh!!!
 function cca() {
     m = 1
     lista_mes.forEach(num_mes => {
