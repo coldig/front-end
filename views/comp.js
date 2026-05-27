@@ -1,4 +1,4 @@
-var gay = document.querySelector(".area__calendario")
+var areac = document.querySelector(".area__calendario")
 
 const data = new Date();
 const mes = data.getMonth();
@@ -16,7 +16,7 @@ function getDiasNoMes(mes, ano) {
 }
 
 
-var gay3 = getDiasNoMes(ano, mes)
+var tr1 = getDiasNoMes(ano, mes)
 var primeirodia = null
 
 //retorna integer de 0 a 6, 0 sendo segunda e 6 sendo domingo (tem 7 numeros ai)
@@ -29,7 +29,7 @@ function tremdomes(){
     console.log(lista_blank)
 }
 
-function colocarblanknosmespranaoconfundirdepois(){
+function blankdias(){
     m = 1
     lista_blank.forEach(num_blank => {
         let pai = document.getElementById(m);
